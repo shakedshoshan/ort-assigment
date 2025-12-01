@@ -2,7 +2,7 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import AppLayout from './components/layout/AppLayout';
 import { AuthGuard } from './components/layout';
-import { TeacherDashboard, QuestionView, StudentForm } from './pages';
+import { TeacherDashboard, QuestionView, StudentForm, HelloWorld } from './pages';
 import './App.css';
 
 function App() {
@@ -27,6 +27,9 @@ function App() {
           
           {/* Student route */}
           <Route path="/student" element={<StudentForm />} />
+          
+          {/* Hello World route */}
+          <Route path="/hello" element={<HelloWorld />} />
           
           {/* Catch all route */}
           <Route path="*" element={<Navigate to="/teacher" replace />} />
